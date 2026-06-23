@@ -12,8 +12,10 @@ df = spark.read.format("csv") \
 # Filter to show only rows where sale_id = 1001
 df = df.filter(df.sale_id == 1001)
 
+
+
 # Display the dataframe
-display(df)
+display(df, df1, df2)
 
 
 
